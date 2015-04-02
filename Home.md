@@ -7,3 +7,5 @@ Not the best wiki, but this will do for now...
 * Equipment
 * Monsters and Enemies
 * Players and NPCs
+
+(Todo: Make pages)
